@@ -1,0 +1,1 @@
+[wiki](https://wiki.bigtime.gg/big-time-getting-started/welcome-to-the-big-time-wiki)
