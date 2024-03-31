@@ -1,5 +1,6 @@
 # Pinning service providers
 - Filebase
+  - $20 per month for API access
 - 4EVERLand
 - Pinata
 - Estuary
