@@ -9,3 +9,4 @@
 ## Vendors
 - TrustWallet
 - [Eth Wallets](https://github.com/davidkhala/eth/wiki/wallet)
+- [Phantom](https://phantom.app/)
