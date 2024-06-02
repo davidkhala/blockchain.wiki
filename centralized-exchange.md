@@ -1,5 +1,5 @@
 # CEX
-# White label
+## White label
 - https://www.hollaex.com/white-label-crypto-exchange
 - [Blockchain App Factory](https://www.linkedin.com/company/blockchainappfactory/)
   - tags: India, SI business. 10 years
@@ -28,3 +28,5 @@
   - tags: SI business, India
 - ~sdlccorp.com~
 - Others top: https://medium.com/coinmonks/top-20-white-label-crypto-exchange-software-providers-in-2024-393c9edd67a9
+## exchange core
+- transbit.io
