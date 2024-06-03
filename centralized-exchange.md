@@ -26,7 +26,7 @@
   - tags: famous, New York. 
 - Prolitus Technologies
   - tags: SI business, India
-- ~sdlccorp.com~
 - Others top: https://medium.com/coinmonks/top-20-white-label-crypto-exchange-software-providers-in-2024-393c9edd67a9
-## exchange core
+## Exchange Core
 - transbit.io
+- Aeron.io
