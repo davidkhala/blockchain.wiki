@@ -1,6 +1,7 @@
 # CEX
 ## White label
-- https://www.hollaex.com/white-label-crypto-exchange
+- [HollaEx](https://www.hollaex.com/white-label-crypto-exchange)
+  - [open source core](https://github.com/hollaex/hollaex-kit)
 - [Blockchain App Factory](https://www.linkedin.com/company/blockchainappfactory/)
   - tags: India, SI business. 10 years
 - Addus Technologies
