@@ -1,4 +1,7 @@
 # CEX
+https://www.bitget.com/zh-CN/
+- [Github](https://github.com/BitgetLimited)
+
 ## White label
 - [HollaEx](https://www.hollaex.com/white-label-crypto-exchange)
   - [open source core](https://github.com/hollaex/hollaex-kit)
