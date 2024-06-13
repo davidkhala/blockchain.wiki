@@ -1,4 +1,5 @@
 # CEX
+[Rank by coingecko](https://www.coingecko.com/en/exchanges)
 https://www.bitget.com/zh-CN/
 - [Github](https://github.com/BitgetLimited)
 
