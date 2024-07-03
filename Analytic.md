@@ -10,3 +10,10 @@
 - Optimism: [Optimistic Ethereum Explorer](https://optimistic.etherscan.io/)
 - Harmony: [Harmony Block Explorer](https://explorer.harmony.one/)
 - Fantom: [FTMScan](https://ftmscan.com/)
+
+# Market News media
+- https://cointelegraph.com
+- http://www.bitcoin86.com
+- https://www.coindeskkorea.com/
+- www.timetocoin.com
+
