@@ -7,7 +7,14 @@
   - C++ with a set of strict C interfaces
 
 ## [WalletConnect](https://walletconnect.com/)
-WalletConnect is a bridge that connects Decentralized Applications ([DApps](https://www.bitcoin.com/get-started/what-is-a-dapp/)) to your web3 crypto wallet
+WalletConnect Protocol is a bridge that connects Decentralized Applications ([DApps](https://www.bitcoin.com/get-started/what-is-a-dapp/)) to your web3 crypto wallet
+- helps mobile wallet users easily connect to desktop apps through QR code.
+- enables interoperability between 500+ wallets and 3,000+ apps across 150+ chains
+
+WalletConnect company products
+### AppKit
+
+### WalletKit
 
 # Vendors
 - TrustWallet
@@ -15,4 +22,5 @@ WalletConnect is a bridge that connects Decentralized Applications ([DApps](http
 - [Phantom](https://phantom.app/)
 - [Rainbow](https://rainbow.me/)
 
+# Sign in with Wallet
 
