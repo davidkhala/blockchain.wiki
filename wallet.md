@@ -13,5 +13,5 @@
 - [Rainbow](https://rainbow.me/)
 
 
-# WalletConnect
+# [WalletConnect](https://walletconnect.com/)
 WalletConnect is a bridge that connects Decentralized Applications ([DApps](https://www.bitcoin.com/get-started/what-is-a-dapp/)) to your web3 crypto wallet
