@@ -22,10 +22,15 @@ WalletConnect company products
 - [Phantom](https://phantom.app/)
 - [Rainbow](https://rainbow.me/)
 
+- [squads]
+  - [wallet provision](https://app.squads.so/squads)
+
 # Sign in with Wallet
 
-# Wallet Provion
+# Wallet Provision
 ## [tiplink](https://tiplink.io/)
 - Create a frictionless wallet with just a Google Account.
+## 
+
 
 
