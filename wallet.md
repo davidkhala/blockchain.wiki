@@ -1,1 +1,0 @@
-migrated to https://github.com/davidkhala/wallets
