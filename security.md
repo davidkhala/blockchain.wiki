@@ -6,7 +6,7 @@ Maximal Extractable Value (MEV) refers to the maximum amount of value a blockcha
 # vendors
 
 
-## Audit provider
+## Contract audit providers
 - Certik
 - SlowMist
 - Beosin
